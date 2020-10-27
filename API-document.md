@@ -144,25 +144,6 @@ Example
 }
 ```
 
-## 이슈 제목 수정
-
-| Method |          uri          | session |
-|:------:|:---------------------:|:-------:|
-| PATCH  | /api/issues/title/:no |    O    |
-
-
-- Req
-```
-{
-    title: string
-}
-```
-- Res
-```
-{
-
-}
-```
 
 
 ## 이슈 label 추가
