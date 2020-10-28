@@ -1,3 +1,5 @@
+# [team19] IOS 활동기록
+
 ## Day 1
 
 ### .success
@@ -59,3 +61,25 @@
 - CollectionView swipe delete
 
     현재 검색해서 찾아낸 결과로는, CollectionView에서 swipe를 통해 delete를 처리하기 위해선 compositional Layout을 적용해야만 했다. 현재는 flowLayout으로 이미 적용을 마친 상태고, 당장 적용하기 위해선 compositional Layout에 대한 이해가 필요했고, 선택 요구사항이기 때문에 보류 항목으로 분류했다.
+
+## Day 3
+
+### .success
+
+- Code Convention 적용
+
+    SwiftLint를 적용하고, Code Convention에 맞게 code를 수정했다. 
+
+- 협업 규칙 확립
+
+    2일동안의 pair programming을 시도해본 결과, 생각하지 못했던 여러가지 문제점에 대해 고민 해봤다.
+
+     확실한 규칙이 확립되어 있지 않아서 뭔가 시간을 효율적으로 사용하지 못했다. 그래서 협업 규칙에 대해 자세하게 논의 해봤고, pair programming 규칙과 ground rule에 대한 문서를 작성했다. [https://github.com/boostcamp-2020/IssueTracker-19/wiki/[team19]-iOS-협업-규칙](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5Bteam19%5D-iOS-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99)
+
+### .fix
+
+- 
+
+### .fail
+
+-
