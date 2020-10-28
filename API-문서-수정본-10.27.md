@@ -126,7 +126,7 @@ Example
 
 | Method |             uri              | session |
 |:------:|:----------------------------:|:-------:|
-|  POST  | /api/issues/:no/assignee |    O    |
+|  POST  | /api/issues/:no/assignees |    O    |
 
 
 - Req
@@ -146,7 +146,7 @@ Example
 
 | Method |                  uri                  | session |
 |:------:|:-------------------------------------:|:-------:|
-| DELETE | /api/issues/:no/assignee/:assigneeNo |    O    |
+| DELETE | /api/issues/:no/assignees/:assigneeNo |    O    |
 
 
 - Req
@@ -168,7 +168,7 @@ Example
 
 | Method |          uri          | session |
 |:------:|:---------------------:|:-------:|
-|  POST  | /api/issues/:no/label |    O    |
+|  POST  | /api/issues/:no/labels |    O    |
 
 
 - Req
@@ -188,7 +188,7 @@ Example
 
 | Method |          uri          | session |
 |:------:|:---------------------:|:-------:|
-| DELETE | /api/issues/:no/label/:labelNo |    O    |
+| DELETE | /api/issues/:no/labels/:labelNo |    O    |
 
 
 - Req
@@ -454,7 +454,7 @@ Example
 {
     title: string,
     description: string | null,
-    due_date: string | null
+    dueDate: string | null
 }
 ```
 - Res
