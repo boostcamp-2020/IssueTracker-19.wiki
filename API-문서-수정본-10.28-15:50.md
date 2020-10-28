@@ -151,9 +151,9 @@ Example
 ```
 {
     title: string,
-    assignee_no: [number],
-    milestone_no: number,
-    label_no: [number]
+    assigneeNo: [number],
+    milestoneNo: number,
+    labelNo: [number]
 }
 ```
 - Res
