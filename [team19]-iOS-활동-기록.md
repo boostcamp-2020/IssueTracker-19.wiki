@@ -1,5 +1,3 @@
-# [team19] IOS 활동기록
-
 ## Day 1
 
 ### .success
