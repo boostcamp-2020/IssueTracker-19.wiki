@@ -106,7 +106,7 @@ Example
         {
             no: number,
             title: string,
-            userNickname: string,
+            author: string,
             assignees: [user],
             labels: [label],
             isOpened: boolean,
