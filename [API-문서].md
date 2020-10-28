@@ -104,7 +104,7 @@ Example
 {
     issues: [
         {
-            issueNo: number,
+            no: number,
             title: string,
             userNickname: string,
             assignees: [user],
@@ -338,7 +338,6 @@ Example
 - Req
 ```
 {
-    issueNo: number,
     content: string,
     isHead: boolean
 }
