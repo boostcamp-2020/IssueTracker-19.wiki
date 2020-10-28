@@ -23,22 +23,51 @@
 ---
 # API Document
 
-### 10.27 21:07 수정 by 권현준
-### [수정 내역]
 
-### 1. 검색 조건에서 키워드가 빠져서 추가
-- 필터 조건말고 키워드로도 검색이 가능해야합니다.
+## 데이터 타입 정리
+```
+datetime: `2020-12-31 23:59:59`
+    
+date: `2020-12-13`
+    
+user: {
+    no: number,
+    nickname: string,
+    image: string
+}
 
-### 2. issues 관련 모든 api 오류 수정
-- /api/issues/:no/... 형태가 되어야합니다. ( '어떤' 이슈의 마일스톤, 레이블, 코멘트 등을 추가하는지를 알아야하기 때문)
-- 기존은 /api/issues/label/:no 와 같은 형태여서 바꿨습니다.
-### 3. comment 조회 api가 빠져서 추가
+issue: {
+    no: number,
+    title: string,
+    author: user,
+    assignees: [user],
+    labels: [label],
+    isOpened: boolean,
+    createdAt: datetime,
+    closedAt: datetime | null,
+    milestone: milestone | null,
+    comments: [comment]
+}
 
-### 4. query, params으로 오는 변수를 camelCase로 변경
+label: {
+    no: number,
+    name: string,
+    description: string,
+    color: string
+}
 
-- 프론트나 서버에서 camelCase로 변경하는 부분이 필요합니다. 저는 프론트에서 camelCase로 변경하고 서버에서는 그대로 받아쓰도록 하는게 좋을것 같은데, 그걸 어디서 하는게 좋을 지 논의해보면 좋을 것 같아요. 우선 현재 문서에 있는 변수는 모두 camelCase로 바꿨습니다.
-- 
-### 5. DELETE 메소드는 body가 없는데, body로 값을 준 api가 있어서 params으로 변경했습니다.
+milestone: {
+    no: number,
+    totalTasks: number,
+    closedTasks: number,
+    isClosed: boolean,
+    isDeleted: boolean,
+    dueDate: date | null,
+    description: string | null,
+}
+
+```
+
 ---
 # Issue
 
@@ -73,7 +102,20 @@ Example
 - Res
 ```
 {
-    issues: []
+    issues: [
+        {
+            issueNo: number,
+            title: string,
+            userNickname: string,
+            assignees: [user],
+            labels: [label],
+            isOpened: boolen,
+            createdAt: datetime,
+            closedAt: datetime | null,
+            milestone: milestone | null,
+            commentCount: number
+        }
+    ]
 }
 ```
 
@@ -93,12 +135,7 @@ Example
 - Res
 ```
 {
-    issue: {
-        comments: [],
-        milestone : string,
-        labels : [],
-        assignees: [],
-    }
+    issue : issue
 }
 ```
 
@@ -364,7 +401,7 @@ Example
 - Res
 ```
 {
-    labels: []
+    labels: [label]
 }
 ```
 
@@ -430,7 +467,7 @@ Example
 
 # Milestone
 
-## 마일스톤 조회
+## 모든 마일스톤 조회
 
 | Method |       uri       | session |
 |:------:|:---------------:|:-------:|
@@ -443,7 +480,24 @@ Example
 - Res
 ```
 {
-    milestones: []
+    milestones: [milestone]
+}
+```
+
+## 하나의 마일스톤 조회
+
+| Method |       uri       | session |
+|:------:|:---------------:|:-------:|
+|  GET   | /api/milestones/:no |    O    |
+
+
+- Req
+```
+```
+- Res
+```
+{
+    milestone: milestone
 }
 ```
 
