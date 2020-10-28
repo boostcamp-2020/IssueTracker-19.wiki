@@ -77,6 +77,31 @@ Example
 }
 ```
 
+## 특정 이슈 조회
+
+| Method |         uri         | session |
+|:------:|:-------------------:|:-------:|
+|  GET  | /api/issues/:no |    O    |
+
+
+- Req
+```
+{
+
+}
+```
+- Res
+```
+{
+    issue: {
+        comments: [],
+        milestone : string,
+        labels : [],
+        assignees: [],
+    }
+}
+```
+
 ## 이슈 생성
 
 | Method |     uri     | session |
@@ -263,26 +288,6 @@ Example
 ```
 {
 
-}
-```
-
-## 이슈 comment 조회
-
-| Method |         uri         | session |
-|:------:|:-------------------:|:-------:|
-|  GET  | /api/issues/:no/comments |    O    |
-
-
-- Req
-```
-{
-
-}
-```
-- Res
-```
-{
-    comments: []
 }
 ```
 
