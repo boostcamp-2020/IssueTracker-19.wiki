@@ -82,7 +82,7 @@ milestone: {
 
 |   query   |        data        |              comment               |
 |:---------:|:------------------:|:----------------------------------:|
-|   open    |    true, false     |        열린 이슈, 닫힌 이슈        |
+|   isOpened    |    true, false     |        열린 이슈, 닫힌 이슈        |
 |  author   | @me, user_nickname | 내가 쓴 글, 특정 유저가 쓴 글 검색 |
 | assignee  | @me, user_nickname |      담당자 (할당된 이슈)검색      |
 | milestone |  milestone_title   |           마일스톤 검색            |
@@ -92,7 +92,7 @@ milestone: {
 
 Example
 ```
-/api/issues?open=true&label=bug&label=document
+/api/issues?isOpened=true&label=bug&label=document
 -> 이렇게 하면 label이 배열형태로 전달됨.
 ```
 
@@ -109,7 +109,7 @@ Example
             userNickname: string,
             assignees: [user],
             labels: [label],
-            isOpened: boolen,
+            isOpened: boolean,
             createdAt: datetime,
             closedAt: datetime | null,
             milestone: milestone | null,
