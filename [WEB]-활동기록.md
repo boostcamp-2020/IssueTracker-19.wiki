@@ -56,8 +56,8 @@ const router = express.Router({mergeParams: true});
 ### **.fix**
 
 - [x] API 변경
-    - 이슈를 등록하는 부분 변경
-    - 코멘트 API 전체적 구조 변경
+  - 이슈를 등록하는 부분 변경
+  - 코멘트 API 전체적 구조 변경
 
 ### **.fail**
 - 
