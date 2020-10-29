@@ -82,17 +82,17 @@ milestone: {
 
 |   query   |        data        |              comment               |
 |:---------:|:------------------:|:----------------------------------:|
-|   isOpened    |    true, false     |        열린 이슈, 닫힌 이슈        |
+|   isOpened    |    1, 0 |        열린 이슈, 닫힌 이슈        |
 |  author   | @me, user_nickname | 내가 쓴 글, 특정 유저가 쓴 글 검색 |
 | assignee  | @me, user_nickname |      담당자 (할당된 이슈)검색      |
 | milestone |  milestone_title   |           마일스톤 검색            |
-|  comment  |    true, false     |        내가 댓글을 단 이슈         |
+|  comment  |    1, 0 |        내가 댓글을 단 이슈         |
 |   label   |     label_name     |  레이블 검색 **여러개 작성 가능**  |
 | keyword  | string | 검색할 키워드 문자열  |
 
 Example
 ```
-/api/issues?isOpened=true&label=bug&label=document
+/api/issues?isOpened=1&label=bug&label=document
 -> 이렇게 하면 label이 배열형태로 전달됨.
 ```
 
