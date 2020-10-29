@@ -357,7 +357,7 @@ Example
 
 | Method |           uri           | session |
 |:------:|:-----------------------:|:-------:|
-| PATCH  | /api/comments/:commentNo |    O    |
+| PATCH  | /api/comments/:no |    O    |
 
 
 - Req
@@ -377,7 +377,7 @@ Example
 
 | Method |           uri           | session |
 |:------:|:-----------------------:|:-------:|
-| DELETE | /api/comments/:commentNo |    O    |
+| DELETE | /api/comments/:no |    O    |
 
 
 - Req
