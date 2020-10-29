@@ -156,7 +156,8 @@ Example
     title: string,
     assigneeNos: [number],
     milestoneNo: number,
-    labelNos: [number]
+    labelNos: [number],
+    content: string
 }
 ```
 - Res
