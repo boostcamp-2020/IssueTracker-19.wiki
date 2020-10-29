@@ -343,8 +343,7 @@ Example
 ```
 {
     issueNo: number,
-    content: string,
-    isHead: boolean
+    content: string
 }
 ```
 - Res
