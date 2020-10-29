@@ -51,6 +51,7 @@ const router = express.Router({mergeParams: true});
 - [x] 이슈 open/close 구현
 - [x] 이슈 assignee 변경 개선(bulk 쿼리문으로 변경)
 - [x] 이슈의 마일스톤 변경 구현
+- [x] PR 충돌 해결 및 Master 브랜치에 머지 후 코드 프리징
 
 ### **.fix**
 
