@@ -60,6 +60,7 @@ label: {
 
 milestone: {
     no: number,
+    title: string,
     totalTasks: number,
     closedTasks: number,
     isClosed: boolean,
