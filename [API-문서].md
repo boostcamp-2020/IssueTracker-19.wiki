@@ -335,12 +335,13 @@ Example
 
 | Method |         uri         | session |
 |:------:|:-------------------:|:-------:|
-|  POST  | /api/issues/:no/comments |    O    |
+|  POST  | /api/comments |    O    |
 
 
 - Req
 ```
 {
+    issueNo: number,
     content: string,
     isHead: boolean
 }
@@ -356,7 +357,7 @@ Example
 
 | Method |           uri           | session |
 |:------:|:-----------------------:|:-------:|
-| PATCH  | /api/issues/:no/comments/:commentNo |    O    |
+| PATCH  | /api/comments/:commentNo |    O    |
 
 
 - Req
@@ -376,7 +377,7 @@ Example
 
 | Method |           uri           | session |
 |:------:|:-----------------------:|:-------:|
-| DELETE | /api/issues/:no/comments/:commentNo |    O    |
+| DELETE | /api/comments/:commentNo |    O    |
 
 
 - Req
