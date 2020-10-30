@@ -1,4 +1,4 @@
-## IssueTracker Group 19
+### IssueTracker [Group 19]
 
 ### 📑 Documents
 - [DB 설계](https://github.com/boostcamp-2020/IssueTracker-19/wiki/DB)
