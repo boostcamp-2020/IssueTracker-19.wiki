@@ -79,12 +79,12 @@
 
 ### **.success**
 
-- 이슈 다중 선택 편집 화면 #8
-- 스와이프 #6
+- [이슈 다중 선택 편집 화면](https://github.com/boostcamp-2020/IssueTracker-19/issues/8)
+- [스와이프](https://github.com/boostcamp-2020/IssueTracker-19/issues/6)
 
 ### **.fail**
 
-- 이슈 세부 항목 타이틀 뷰 #5
+- [이슈 세부 항목 타이틀 뷰](https://github.com/boostcamp-2020/IssueTracker-19/issues/5)
     - 0.5MD 의 짧은 작업이지만, 구현에 익숙하지 않아 시간이 오래 걸렸음.
 
 ### .comment
