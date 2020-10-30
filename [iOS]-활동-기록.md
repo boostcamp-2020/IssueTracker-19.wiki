@@ -10,8 +10,6 @@
 
     한 프로젝트를 협업 해본 경험이 없어서 충돌이 일어날 수 있는 상황을 가상으로 테스트 해봤다. 
 
-### .fix
-
 - GET과 POST
 
     Sign in with Github 기능 구현 도중 HTTP 요청 방식을 POST로 설정하여 문제가 발생했었다. [github docs]([https://api.github.com/user](https://api.github.com/user)) 상에는 GET 방식으로 호출하도록 나와있었지만, 잘못 설정한 POST 요청의 첫 응답이 정상적이라고 생각하고 그대로 구현했었다. 이후 두번째, 세번째 요청의 응답은 기대하던 것과 달랐고, GET 방식으로 정정하여 해결하였다. 
@@ -43,8 +41,6 @@
 - Floating Button
 
     root view의 child로 collection view가 있는데, storyboard 상에서 button을 root view의 subview로서 추가하여 상단에 보이게 하는 방법을 알지 못해서 일단은 코드로 구현하였다. 시간적 여유가 있다면 interface builder에서 구현할 수 있는 방법을 알아낼 것이다.
-
-### .fix
 
 - label border
 
@@ -86,11 +82,6 @@
 - 이슈 다중 선택 편집 화면 #8
 - 스와이프 #6
 
-### **.fix**
-
-- Sign in with Github 버튼 동작 시 다음 뷰가 먼저 보여지는 버그
-    - 비동기 처리 로직을 수정할 필요가 있음.
-
 ### **.fail**
 
 - 이슈 세부 항목 타이틀 뷰 #5
@@ -99,3 +90,11 @@
 ### .comment
 
 - 협업 룰의 보완이 필요한 듯 하다.
+
+## [Day 5] 10/30
+
+### **.fix**
+
+- Sign in with Github 버튼 동작 시 다음 뷰가 먼저 보여지는 버그
+
+    NotificationCenter를 사용해서 로그인 되는 시점에 화면을 전환
