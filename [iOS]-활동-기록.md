@@ -74,7 +74,28 @@
 
      확실한 규칙이 확립되어 있지 않아서 뭔가 시간을 효율적으로 사용하지 못했다. 그래서 협업 규칙에 대해 자세하게 논의 해봤고, pair programming 규칙과 ground rule에 대한 문서를 작성했다. [https://github.com/boostcamp-2020/IssueTracker-19/wiki/[team19]-iOS-협업-규칙](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5Bteam19%5D-iOS-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99)
 
-### 학습 사항
+### .comment
 - [issue-6](https://github.com/boostcamp-2020/IssueTracker-19/issues/6) 구현을 위해 다음 내용 학습
    - Diffable DataSource [링크](https://www.raywenderlich.com/8241072-ios-tutorial-collection-view-and-diffable-data-source)
    - Compositional Layout [링크](https://www.raywenderlich.com/5436806-modern-collection-views-with-compositional-layouts)
+
+## [Day 4] 10/29
+
+### **.success**
+
+- 이슈 다중 선택 편집 화면 #8
+- 스와이프 #6
+
+### **.fix**
+
+- Sign in with Github 버튼 동작 시 다음 뷰가 먼저 보여지는 버그
+    - 비동기 처리 로직을 수정할 필요가 있음.
+
+### **.fail**
+
+- 이슈 세부 항목 타이틀 뷰 #5
+    - 0.5MD 의 짧은 작업이지만, 구현에 익숙하지 않아 시간이 오래 걸렸음.
+
+### .comment
+
+- 협업 룰의 보완이 필요한 듯 하다.
