@@ -155,10 +155,10 @@ Example
 ```
 {
     title: string,
-    assigneeNos: [number],
-    milestoneNo: number,
-    labelNos: [number],
-    content: string
+    content: string,
+    assigneeNos: [number] | null,
+    milestoneNo: number | null,
+    labelNos: [number] | null
 }
 ```
 - Res
