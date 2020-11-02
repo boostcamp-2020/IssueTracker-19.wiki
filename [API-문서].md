@@ -47,7 +47,7 @@ issue: {
     isOpened: boolean,
     createdAt: datetime,
     closedAt: datetime | null,
-    milestone: milestone | null,
+    milestone: { no, title, isClosed, isDeleted, dueDate, description } | null,
     comments: [comment]
 }
 
