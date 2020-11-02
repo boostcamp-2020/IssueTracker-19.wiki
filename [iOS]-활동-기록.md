@@ -98,3 +98,15 @@
 - Sign in with Github 버튼 동작 시 다음 뷰가 먼저 보여지는 버그
 
     NotificationCenter를 사용해서 로그인 되는 시점에 화면을 전환
+
+## [Day 6] 11/02
+
+### **.success**
+
+- list collection view 추상화
+    - 여러개의 뷰 컨트롤러가 비슷한 레이아웃을 갖기 때문에, 이를 추상화하여 코드 재사용
+
+### **.fix**
+
+- CollectionViewListCell bug fix
+    - 선택모드에서 선택 했을 경우, 뒷배경의 색상이 존재하지 않게 설정해줬다.
