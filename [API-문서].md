@@ -115,7 +115,8 @@ Example
             isOpened: boolean,
             createdAt: datetime,
             closedAt: datetime | null,
-            milestone: milestone | null,
+            milestoneNo: milestoneNo | null,
+            milestoneTitle: milestoneTitle | null,
             commentCount: number
         }
     ]
