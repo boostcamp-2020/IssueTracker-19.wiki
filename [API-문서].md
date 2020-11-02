@@ -420,7 +420,7 @@ Example
 ```
 {
     name: string,
-    description: string,
+    description: string | null,
     color: string
 }
 ```
@@ -441,7 +441,7 @@ Example
 ```
 {
     name: string,
-    description: string,
+    description: string | null,
     color: string
 }
 ```
