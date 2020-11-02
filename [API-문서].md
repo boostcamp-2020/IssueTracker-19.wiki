@@ -117,8 +117,7 @@ Example
             closedAt: datetime | null,
             milestoneNo: milestoneNo | null,
             milestoneTitle: milestoneTitle | null,
-            commentCount: number,
-            comments: [comment]
+            commentCount: number
         }
     ]
 }
