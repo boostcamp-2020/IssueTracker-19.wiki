@@ -1,5 +1,6 @@
 # API Document
 
+
 ## 데이터 타입 정리
 ```
 boolean : true -> 1, false, -> 0 으로 주시면 됩니다.
@@ -96,6 +97,30 @@ milestone: {
 ```
 
 ---
+# 로그인, 회원가입
+
+## 로그인
+
+| Method |       uri       | session |
+|:------:|:---------------:|:-------:|
+|  POST  | /api/auth/login |    X    |
+
+- Req
+```
+{
+    id : string,
+    pw : string
+}
+```
+
+- Response Headers
+```
+{
+    Set-Cookie: string
+}
+```
+
+
 # Issue
 
 ## 이슈들 가져오기 (검색)
