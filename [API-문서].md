@@ -1,28 +1,4 @@
-
-# Status code
----
-## Success
-- 200 OK
-- 201 POST Created
-
-## Error
-- 401
-    - 인증(세션, 쿠키 문제) -> 로그인 화면으로 돌아가야 함
-- 403
-    - 권한 문제 -> 악의적인 API 사용
-- 500
-    - 서버 로직 문제
-
-## Error message response
-```
-{
-    message : string
-}
-```
-
----
 # API Document
-
 
 ## 데이터 타입 정리
 ```
@@ -71,6 +47,54 @@ milestone: {
 
 ```
 
+## 보내는 데이터, 받는 데이터 정리
+
+> **각 API에서 사용하지 않는 데이터 필드는 생략 됨**
+
+- Query
+    - [쿼리 스트링](https://en.wikipedia.org/wiki/Query_string)
+
+- Request HTTP Header
+    > 모든 API에서 공통으로 사용
+```
+'Content-Type': 'application/json'
+```
+
+- Response HTTP Header
+
+- Request HTTP header
+    > Session 인증이 필요한 API에 사용
+```
+'Cookie': 'connect.sid=s%3ATtpKjLtSCEGWk.bZmdM71To' <- 예시 값
+```
+
+- Req(request)
+    > json 데이터
+
+- Res(response)
+    > json 데이터
+
+- HTTP Status code
+
+    - Success
+        - 200 OK
+        - 201 POST Created
+
+    - Error
+        - 401
+            - 인증(세션, 쿠키 문제) -> 로그인 화면으로 돌아가야 함
+        - 403
+            - 권한 문제 -> 악의적인 API 사용
+        - 500
+            - 서버 로직 문제
+
+- Error message response
+```
+{
+    message : string
+}
+```
+
 ---
 # Issue
 
@@ -85,13 +109,13 @@ milestone: {
 
 |   query   |        data        |              comment               |
 |:---------:|:------------------:|:----------------------------------:|
-|   isOpened    |    1, 0 |        열린 이슈, 닫힌 이슈        |
+| isOpened  |        1, 0        |        열린 이슈, 닫힌 이슈        |
 |  author   | @me, user_nickname | 내가 쓴 글, 특정 유저가 쓴 글 검색 |
 | assignee  | @me, user_nickname |      담당자 (할당된 이슈)검색      |
 | milestone |  milestone_title   |           마일스톤 검색            |
-|  comment  |    1, 0 |        내가 댓글을 단 이슈         |
+|  comment  |        1, 0        |        내가 댓글을 단 이슈         |
 |   label   |     label_name     |  레이블 검색 **여러개 작성 가능**  |
-| keyword  | string | 검색할 키워드 문자열  |
+|  keyword  |       string       |        검색할 키워드 문자열        |
 
 Example
 ```
@@ -99,9 +123,6 @@ Example
 -> 이렇게 하면 label이 배열형태로 전달됨.
 ```
 
-- Req
-```
-```
 - Res
 ```
 {
@@ -125,17 +146,10 @@ Example
 
 ## 특정 이슈 조회
 
-| Method |         uri         | session |
-|:------:|:-------------------:|:-------:|
-|  GET  | /api/issues/:no |    O    |
+| Method |       uri       | session |
+|:------:|:---------------:|:-------:|
+|  GET   | /api/issues/:no |    O    |
 
-
-- Req
-```
-{
-
-}
-```
 - Res
 ```
 {
@@ -149,8 +163,6 @@ Example
 |:------:|:-----------:|:-------:|
 |  POST  | /api/issues |    O    |
 
-
-
 - Req
 ```
 {
@@ -159,12 +171,6 @@ Example
     assigneeNos: [number] | null,
     milestoneNo: number | null,
     labelNos: [number] | null
-}
-```
-- Res
-```
-{
-
 }
 ```
 
@@ -181,18 +187,12 @@ Example
     title: string
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 
 ## 이슈 assignee 추가
 
-| Method |             uri              | session |
-|:------:|:----------------------------:|:-------:|
+| Method |            uri            | session |
+|:------:|:-------------------------:|:-------:|
 |  POST  | /api/issues/:no/assignees |    O    |
 
 
@@ -200,12 +200,6 @@ Example
 ```
 {
     assigneeNo: number
-}
-```
-- Res
-```
-{
-
 }
 ```
 
@@ -216,25 +210,11 @@ Example
 | DELETE | /api/issues/:no/assignees/:assigneeNo |    O    |
 
 
-- Req
-```
-{
-
-}
-```
-- Res
-```
-{
-
-}
-```
-
-
 
 ## 이슈 label 추가
 
-| Method |          uri          | session |
-|:------:|:---------------------:|:-------:|
+| Method |          uri           | session |
+|:------:|:----------------------:|:-------:|
 |  POST  | /api/issues/:no/labels |    O    |
 
 
@@ -244,32 +224,14 @@ Example
     labelNo: number
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 ## 이슈 label 삭제
 
-| Method |          uri          | session |
-|:------:|:---------------------:|:-------:|
+| Method |               uri               | session |
+|:------:|:-------------------------------:|:-------:|
 | DELETE | /api/issues/:no/labels/:labelNo |    O    |
 
 
-- Req
-```
-{
-
-}
-```
-- Res
-```
-{
-
-}
-```
 
 ## 이슈 milestone 변경
 
@@ -284,12 +246,6 @@ Example
     milestoneNo: number | null
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 
 ## 이슈 open
@@ -299,19 +255,6 @@ Example
 | PATCH  | /api/issues/:no/open |    O    |
 
 
-- Req
-```
-{
-
-}
-```
-- Res
-```
-{
-
-}
-```
-
 
 ## 이슈 close
 
@@ -320,23 +263,10 @@ Example
 | PATCH  | /api/issues/:no/close |    O    |
 
 
-- Req
-```
-{
-
-}
-```
-- Res
-```
-{
-
-}
-```
-
 ## 이슈 comment 추가
 
-| Method |         uri         | session |
-|:------:|:-------------------:|:-------:|
+| Method |      uri      | session |
+|:------:|:-------------:|:-------:|
 |  POST  | /api/comments |    O    |
 
 
@@ -347,17 +277,11 @@ Example
     content: string
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 ## 이슈 comment 변경
 
-| Method |           uri           | session |
-|:------:|:-----------------------:|:-------:|
+| Method |        uri        | session |
+|:------:|:-----------------:|:-------:|
 | PATCH  | /api/comments/:no |    O    |
 
 
@@ -367,29 +291,13 @@ Example
     content: string,
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 ## 이슈 comment 삭제
 
-| Method |           uri           | session |
-|:------:|:-----------------------:|:-------:|
+| Method |        uri        | session |
+|:------:|:-----------------:|:-------:|
 | DELETE | /api/comments/:no |    O    |
 
-
-- Req
-```
-```
-- Res
-```
-{
-
-}
-```
 
 # Label
 
@@ -399,9 +307,6 @@ Example
 |:------:|:-----------:|:-------:|
 |  GET   | /api/labels |    O    |
 
-- Req
-```
-```
 - Res
 ```
 {
@@ -424,12 +329,7 @@ Example
     color: string
 }
 ```
-- Res
-```
-{
 
-}
-```
 
 ## 레이블 변경
 
@@ -445,12 +345,6 @@ Example
     color: string
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 ## 레이블 삭제
 
@@ -458,16 +352,6 @@ Example
 |:------:|:---------------:|:-------:|
 | DELETE | /api/labels/:no |    O    |
 
-
-- Req
-```
-```
-- Res
-```
-{
-
-}
-```
 
 # Milestone
 
@@ -477,10 +361,6 @@ Example
 |:------:|:---------------:|:-------:|
 |  GET   | /api/milestones |    O    |
 
-
-- Req
-```
-```
 - Res
 ```
 {
@@ -494,10 +374,6 @@ Example
 |:------:|:---------------:|:-------:|
 |  GET   | /api/milestones/:no |    O    |
 
-
-- Req
-```
-```
 - Res
 ```
 {
@@ -520,12 +396,6 @@ Example
     dueDate: string | null
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 ## 마일스톤 변경
 
@@ -542,12 +412,6 @@ Example
     dueDate: string | null
 }
 ```
-- Res
-```
-{
-
-}
-```
 
 ## 마일스톤 삭제
 
@@ -556,16 +420,6 @@ Example
 | DELETE | /api/milestones/:no |    O    |
 
 
-- Req
-```
-```
-- Res
-```
-{
-
-}
-```
-
 ## 마일스톤 열기
 
 | Method |           uri            | session |
@@ -573,29 +427,8 @@ Example
 | PATCH  | /api/milestones/:no/open |    O    |
 
 
-- Req
-```
-```
-- Res
-```
-{
-
-}
-```
-
 ## 마일스톤 닫기
 
 | Method |            uri            | session |
 |:------:|:-------------------------:|:-------:|
 | PATCH  | /api/milestones/:no/close |    O    |
-
-
-- Req
-```
-```
-- Res
-```
-{
-
-}
-```
