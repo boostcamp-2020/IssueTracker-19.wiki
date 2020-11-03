@@ -66,3 +66,22 @@ const router = express.Router({mergeParams: true});
 
 - 월요일부터 3일동안 구조와 문서에 대한 열띤 토론이 있었기에 오늘은 진짜 코드만 작성하면 될 줄 알았다. 하지만 계속해서 변경해야 할 사항이 나온다. 비교적 작은 시스템을 만드는데에도 이렇게 놓친 부분이 많을 줄이야
 - prettier에서 printWidth: 100으로 옵션을 수정합시다! (기존 값 : 80)
+
+
+## [Day 6] 11/02
+
+### **.success**
+
+- API 구현 완성
+- API 코드를 서비스로 분리
+- 리액트 컴포넌트 나누기
+
+### **.fix**
+
+- getIssues API 수정
+
+### **.fail**
+
+- 
+
+### .comment
