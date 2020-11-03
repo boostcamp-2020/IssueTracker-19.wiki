@@ -120,6 +120,28 @@ milestone: {
 }
 ```
 
+## 회원가입
+
+| Method |       uri       | session |
+|:------:|:---------------:|:-------:|
+|  POST  | /api/auth/signup |    X    |
+
+- Req
+```
+{
+    id : string,
+    nickname : string,
+    pw : string | null,
+    auth : "DEFAULT" | "GITHUB" | "APPLE"
+}
+```
+
+- Res
+```
+{
+
+}
+```
 
 # Issue
 
