@@ -33,6 +33,8 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
+      <li> <a href="https://www.notion.so/11-2-1055d338356e44049cc00ef4f7ee5f30">[Day6] 11.02(월)</a> </li>
+      <li> <a href="https://www.notion.so/11-3-d1cdbe717b62427fb4b544f7a622bc4f">[Day7] 11.03(화)</a> </li>
     </ul>
   </div>
 </details>
