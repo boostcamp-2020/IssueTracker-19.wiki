@@ -36,6 +36,9 @@
     <ul>
       <li> <a href="https://www.notion.so/11-2-1055d338356e44049cc00ef4f7ee5f30">[Day6] 11.02(월)</a> </li>
       <li> <a href="https://www.notion.so/11-3-d1cdbe717b62427fb4b544f7a622bc4f">[Day7] 11.03(화)</a> </li>
+      <li> <a href="https://www.notion.so/11-4-3eb17a5ff382489faafd19d9ce647aec">[Day8] 11.04(수)</a> </li>
+      <li> <a href="https://www.notion.so/11-5-2e7afef453d24d2bb377e537ffc91b80">[Day9] 11.05(목)</a> </li>
+      <li> <a href="https://www.notion.so/11-6-f616cbcffede4c7d816bd1acdd7a4525">[Day10] 11.06(금)</a> </li>
     </ul>
   </div>
 </details>
