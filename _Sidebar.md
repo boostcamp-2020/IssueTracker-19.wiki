@@ -7,6 +7,7 @@
 - [WEB 디렉토리 구조](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BWEB%5D-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 - [요구사항 정리](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%EB%B6%84%EC%95%BC%EB%B3%84-%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - [Commit, PR 컨벤션](https://github.com/boostcamp-2020/IssueTracker-19/wiki/Commit,-PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Trouble Shooting](https://github.com/boostcamp-2020/IssueTracker-19/wiki/Trouble-Shooting)
 
 ### 🤙 협업 규칙
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BiOS%5D-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99)
