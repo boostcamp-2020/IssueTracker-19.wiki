@@ -49,5 +49,5 @@
 
 ### 💡 그룹 회고
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%F0%9F%94%8A-10.30(%EA%B8%88)-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
-- [Week 2]()
+- [Week 2](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%F0%9F%92%8E-11.06-(%EA%B8%88)-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [Week 3]()
