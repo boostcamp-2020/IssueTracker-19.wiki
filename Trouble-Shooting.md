@@ -1,8 +1,5 @@
 # 혹시모를.. 발표 대비
 
-Created: Nov 6, 2020 11:15 AM
-Created By: 기범 남
-
 # CollectionView Edit Mode
 
 ## 서론
