@@ -11,6 +11,7 @@ date: `2020-12-13`
     
 user: {
     no: number,
+    id : string,
     nickname: string,
     image: string
 }
@@ -479,3 +480,20 @@ Example
 | Method |            uri            | session |
 |:------:|:-------------------------:|:-------:|
 | PATCH  | /api/milestones/:no/close |    O    |
+
+
+# User
+
+## 모든 유저 조회
+
+| Method |    uri     | session |
+|:------:|:----------:|:-------:|
+|  GET   | /api/users |    X    |
+
+- Res
+```
+{
+    users: [user]
+}
+```
+
