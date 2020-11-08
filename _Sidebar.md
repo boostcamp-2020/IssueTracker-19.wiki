@@ -22,11 +22,11 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://www.notion.so/10-26-5dee5f32328c44e69ed04c80f541b65a">[Day1] 10.26(월)</a> </li>
-      <li> <a href="https://www.notion.so/10-27-94f2081290fb4f10a24be988c5327821">[Day2] 10.27(화)</a> </li>
-      <li> <a href="https://www.notion.so/10-28-19de5c7eec394f508ba62bb2a2fe1caa">[Day3] 10.28(수)</a> </li>
-      <li> <a href="https://www.notion.so/10-29-fe99b1fbbae54dc7865bf5a56fbdb86e">[Day4] 10.29(목)</a> </li>
-      <li> <a href="https://www.notion.so/10-30-4a43068293964aa689034a2296f11480">[Day5] 10.30(금)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay1%5D-10.26(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day1] 10.26(월)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay2%5D-10.27(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day2] 10.27(화)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay3%5D-10.28(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day3] 10.28(수)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay4%5D-10.29(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day4] 10.29(목)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay5%5D-10.30(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day5] 10.30(금)</a> </li>
     </ul>
   </div>
 </details>
@@ -34,11 +34,11 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://www.notion.so/11-2-1055d338356e44049cc00ef4f7ee5f30">[Day6] 11.02(월)</a> </li>
-      <li> <a href="https://www.notion.so/11-3-d1cdbe717b62427fb4b544f7a622bc4f">[Day7] 11.03(화)</a> </li>
-      <li> <a href="https://www.notion.so/11-4-3eb17a5ff382489faafd19d9ce647aec">[Day8] 11.04(수)</a> </li>
-      <li> <a href="https://www.notion.so/11-5-2e7afef453d24d2bb377e537ffc91b80">[Day9] 11.05(목)</a> </li>
-      <li> <a href="https://www.notion.so/11-6-f616cbcffede4c7d816bd1acdd7a4525">[Day10] 11.06(금)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay6%5D-11.02(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day6] 11.02(월)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay7%5D-11.03(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day7] 11.03(화)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay8%5D-11.04(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day8] 11.04(수)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay9%5D-11.05(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day9] 11.05(목)</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay10%5D-11.06(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day10] 11.06(금)</a> </li>
     </ul>
   </div>
 </details>
