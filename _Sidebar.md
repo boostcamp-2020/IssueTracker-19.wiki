@@ -56,5 +56,23 @@
 - [Week 3](https://github.com/boostcamp-2020/IssueTracker-19/wiki/%F0%9F%94%A5-11.13-(%EA%B8%88)-3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 
 ### 👨‍👩‍👦‍👦 금요일 피어세션
-- [Week 1]()
-- [Week 2]()
+<details>
+  <summary><b>WEB</b></summary>
+  <div markdown="1">
+    <ul>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5B%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%5D-10.30-(%EA%B8%88)">Week 1</a></li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BWEB-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%5D-11.06-(%EA%B8%88)">Week 2</a></li>
+      <li><a href="#">Week 3</a></li>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>iOS</b></summary>
+  <div markdown="1">
+    <ul>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5B%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%5D-10.30-(%EA%B8%88)">Week 1</a></li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BiOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%5D-11.06-(%EA%B8%88)">Week 2</a></li>
+      <li><a href="#">Week 3</a></li>
+    </ul>
+  </div>
+</details>
