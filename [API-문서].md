@@ -497,3 +497,37 @@ Example
 }
 ```
 
+# Upload
+
+## 이미지 업로드
+| Method |        uri         | session |
+|:------:|:------------------:|:-------:|
+|  POST  | /api/upload/images |    X    |
+
+Req
+```
+ContentType이 multipart/form-data 입니다.
+form-data에 imgs 라는 키 값으로 파일을 추가해서 해당 form을 보내주시면 됩니다. 
+여러 파일도 가능합니다.
+```
+- iOS form-data 전송 예시
+https://nsios.tistory.com/39 
+
+
+Res
+```
+{
+    "fileList" : [string]
+}
+```
+
+Res 예시
+```
+{
+    "fileList": [
+        "http://localhost:3000/imgs/1604818567095_123123.jpg",
+        "http://localhost:3000/imgs/1604818567100_123123.jpg"
+    ]
+    // 이렇게 업로드한 각각의 이미지 경로를 줍니다. 
+}
+```
