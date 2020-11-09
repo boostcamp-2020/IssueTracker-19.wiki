@@ -304,11 +304,38 @@ Example
 
 
 
+## 이슈 여러개 한꺼번에 open
+| Method |       uri        | session |
+|:------:|:----------------:|:-------:|
+| PATCH  | /api/issues/open |    O    |
+
+- Req
+```
+{
+    issueNos: [number]  --> 오픈할 이슈들을 배열로 넣어주세요. 1개 일때도!
+}
+```
+
+
 ## 이슈 close
 
 | Method |          uri          | session |
 |:------:|:---------------------:|:-------:|
 | PATCH  | /api/issues/:no/close |    O    |
+
+
+## 이슈 여러개 한꺼번에 close
+| Method |       uri        | session |
+|:------:|:----------------:|:-------:|
+| PATCH  | /api/issues/close |    O    |
+
+- Req
+```
+{
+    issueNos: [number]  --> 클로즈할 이슈들을 배열로 넣어주세요. 1개 일때도!
+}
+```
+
 
 
 ## 이슈 comment 추가
