@@ -237,7 +237,7 @@ Example
 ```
 
 
-## 이슈 assignee 추가
+## 이슈 assignee 추가 (여러개 동시에 추가 가능)
 
 | Method |            uri            | session |
 |:------:|:-------------------------:|:-------:|
@@ -247,7 +247,7 @@ Example
 - Req
 ```
 {
-    assigneeNos: [number]
+    assigneeNos: [number]   --> 한 개 줄때도 배열로 주세요
 }
 ```
 
@@ -259,7 +259,7 @@ Example
 
 
 
-## 이슈 label 추가
+## 이슈 label 추가  (여러개 가능)
 
 | Method |          uri           | session |
 |:------:|:----------------------:|:-------:|
@@ -269,7 +269,7 @@ Example
 - Req
 ```
 {
-    labelNo: number
+    labelNos: [number]   ---> 한 개여도 배열로 주세요
 }
 ```
 
