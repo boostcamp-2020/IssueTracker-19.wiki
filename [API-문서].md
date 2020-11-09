@@ -247,7 +247,7 @@ Example
 - Req
 ```
 {
-    assigneeNo: number
+    assigneeNos: [number]
 }
 ```
 
