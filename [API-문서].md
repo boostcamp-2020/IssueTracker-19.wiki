@@ -186,7 +186,8 @@ Example
             closedAt: datetime | null,
             milestoneNo: milestoneNo | null,
             milestoneTitle: milestoneTitle | null,
-            commentCount: number
+            commentCount: number,
+            comment: comment <-Head Comment
         }
     ]
 }
