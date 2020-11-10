@@ -46,8 +46,8 @@
   <summary><b>Week 3</b></summary>
   <div markdown="1">
     <ul>
-       <li> <a href="#">[Day10] 11.09(월)</a> </li>
-       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/11.10-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day12] 11.10(화)</a> </li>
+       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay11%5D-11.09(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day10] 11.09(월)</a> </li>
+       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay12%5D-11.10(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day12] 11.10(화)</a> </li>
     </ul>
   </div>
 </details>
