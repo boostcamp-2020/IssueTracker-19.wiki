@@ -48,7 +48,7 @@
     <ul>
        <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay11%5D-11.09(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day10] 11.09(월)</a> </li>
        <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay12%5D-11.10(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day12] 11.10(화)</a> </li>
-       <li> <a href="#">[Day13] 11.11(수)</a> </li>
+       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BDay13%5D-11.11(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">[Day13] 11.11(수)</a> </li>
        <li> <a href="#">[Day14] 11.12(목)</a> </li>
        <li> <a href="#">[Day15] 11.13(금)</a> </li>
     </ul>
