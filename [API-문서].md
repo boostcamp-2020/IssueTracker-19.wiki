@@ -165,6 +165,13 @@ milestone: {
 |   label   |     label_name     |  레이블 검색 **여러개 작성 가능**  |
 |  keyword  |       string       |        검색할 키워드 문자열        |
 
+---
+## **11.12(목) 추가 사항**
+- assignee을 문자열 @null으로 전달하면 assignee가 없는 이슈로 필터링 됩니다.
+- 마찬가지로 milestone도 문자열 @null으로 주면 milestone이 없는 이슈가 필터링 됩니다.
+- label은 문자열 @null으로 주거나 ['@null'] 으로 주면 label이 없는 이슈가 필터링 됩니다.
+---
+
 Example
 ```
 /api/issues?isOpened=1&label=bug&label=document
