@@ -67,7 +67,7 @@
     <ul>
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5B%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%5D-10.30-(%EA%B8%88)">Week 1</a></li>
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BWEB-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%5D-11.06-(%EA%B8%88)">Week 2</a></li>
-      <li><a href="#">Week 3</a></li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-19/wiki/%5BWEB-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%5D-11.13-(%EA%B8%88)">Week 3</a></li>
     </ul>
   </div>
 </details>
